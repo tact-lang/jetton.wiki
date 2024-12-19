@@ -1,6 +1,6 @@
 ## Gas benchmark results
 
-Related issue: 
+Related issue: https://github.com/tact-lang/jetton/issues/5
 
 | Jetton Version - Gas Consumption | SimpleTransfer | JettonBurn | WalletDiscovery | avg. Factor|
 |---------------------------------------|-----------------|-----------------|-----------------|-----------------|
