@@ -2,7 +2,7 @@
 
 Related issue: https://github.com/tact-lang/jetton/issues/5
 
-| Jetton Version - Gas Consumption | SimpleTransfer | JettonBurn | WalletDiscovery | avg. Factor|
+| Jetton Version - Gas Consumption | SimpleTransfer | JettonBurn | WalletDiscovery | Avg. factor|
 |---------------------------------------|-----------------|-----------------|-----------------|-----------------|
 | FunC reference                        | 0.0099692          | 0.0053376 | 0.002827999| 1x |
 | Tact     | 0.0224328    | 0.010996799 | 0.006611199 | 2.22x|
